@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Política de Privacidade — Integração WhatsApp API | OBSYSTEM TECNOLOGIA</title>
+  <meta name="description" content="Política de Privacidade referente ao uso da Integração com a WhatsApp Business API por OBSYSTEM TECNOLOGIA." />
+  <meta name="theme-color" content="#0ea5e9" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Política de Privacidade — WhatsApp API" />
+  <meta property="og:description" content="Como coletamos, usamos e protegemos seus dados quando você conversa com OBSYSTEM TECNOLOGIA pelo WhatsApp." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="{{URL_DESTA_PAGINA}}" />
+
+  <style>
+    :root{
+      --bg:#0b1220;--card:#0f172a;--muted:#94a3b8;--text:#e5e7eb;--brand:#0ea5e9;--brand-2:#22d3ee;--ok:#22c55e;--warn:#f59e0b;--border:#1f2a44;
+      --radius:16px; --maxw:1024px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+      color:var(--text); background:
+        radial-gradient(1200px 600px at 100% 0, rgba(34,211,238,.15), transparent 60%),
+        radial-gradient(800px 400px at 0 100%, rgba(14,165,233,.12), transparent 60%),
+        linear-gradient(180deg,#070b14, #0b1220 35%, #0b1220 70%, #0a1323);
+      line-height:1.6;
+    }
+    a{color:var(--brand); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:var(--maxw); margin:0 auto; padding:24px}
+    header{
+      border:1px solid var(--border);
+      background:linear-gradient(180deg,rgba(255,255,255,.03),rgba(255,255,255,.01));
+      border-radius:var(--radius);
+      padding:28px; margin:24px 0 16px; position:relative; overflow:hidden;
+    }
+    header:before{
+      content:""; position:absolute; inset:-2px; z-index:-1;
+      background:conic-gradient(from 180deg at 50% 50%, rgba(34,211,238,.45), rgba(14,165,233,.4), rgba(2,132,199,.35), rgba(34,211,238,.45));
+      filter:blur(40px); opacity:.25;
+    }
+    .title{display:flex; gap:16px; align-items:center; flex-wrap:wrap}
+    .logo{
+      width:44px; height:44px; border-radius:12px; display:grid; place-items:center; color:white;
+      background: linear-gradient(135deg, var(--brand), var(--brand-2));
+      box-shadow:0 10px 30px rgba(34,211,238,.25);
+      font-weight:800;
+    }
+    h1{font-size:clamp(1.5rem,2.5vw,2rem); margin:0}
+    .badge{font-size:.78rem; color:#cbd5e1; border:1px solid var(--border); border-radius:999px; padding:6px 10px}
+    .grid{display:grid; grid-template-columns:1fr; gap:16px}
+    @media(min-width:960px){ .grid{grid-template-columns: 1.1fr .9fr} }
+    section.card{
+      border:1px solid var(--border); border-radius:var(--radius);
+      background:linear-gradient(180deg,rgba(255,255,255,.02),rgba(255,255,255,.005));
+      padding:22px;
+    }
+    h2{margin:.2rem 0 0.6rem; font-size:1.25rem}
+    h3{margin:1.1rem 0 .4rem; font-size:1.05rem}
+    ul{padding-left:18px; margin:.2rem 0}
+    .note{
+      display:flex; gap:10px; align-items:flex-start;
+      border-left:3px solid var(--brand); padding:10px 12px; background:rgba(14,165,233,.08); border-radius:8px;
+    }
+    .muted{color:var(--muted)}
+    .kbd{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace; background:#0a1427; border:1px solid var(--border); padding:2px 6px; border-radius:6px}
+    footer{
+      margin:24px 0; padding:18px; border-top:1px dashed var(--border); color:#aab4c4; font-size:.92rem
+    }
+    .btn{
+      display:inline-block; padding:10px 14px; border-radius:12px; border:1px solid var(--border);
+      background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));
+    }
+    .cta{display:flex; gap:10px; flex-wrap:wrap}
+    .cta .btn.primary{border:0; background:linear-gradient(135deg,var(--brand),var(--brand-2)); color:#031525; font-weight:700}
+    .list-compact li{margin:.2rem 0}
+    .chip{display:inline-block; border:1px solid var(--border); padding:4px 8px; border-radius:999px; font-size:.78rem; color:#cbd5e1; margin:2px 6px 0 0}
+    /* impressão */
+    @media print{
+      body{background:white; color:#111}
+      header,section.card{box-shadow:none; border-color:#ddd}
+      a{color:#0645ad}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="title">
+        <div class="logo">WA</div>
+        <div>
+          <h1>Política de Privacidade — Integração WhatsApp API</h1>
+          <div class="muted">Controlador: <strong>OBSYSTEM TECNOLOGIA</strong> — CNPJ: <strong>57.269.676/0001-00</strong></div>
+          <div class="badge">Vigente desde: {{DATA_DE_VIGÊNCIA}}</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="grid">
+      <section class="card">
+        <h2>1) Sobre esta Política</h2>
+        <p>Esta Política descreve como a <strong>OBSYSTEM TECNOLOGIA</strong> trata dados pessoais quando você interage conosco via <strong>WhatsApp</strong> por meio da <em>WhatsApp Business API</em> (incluindo Cloud API da Meta ou provedores oficiais).</p>
+        <div class="note">
+          <div>ℹ️</div>
+          <div>Não somos afiliados, patrocinados ou endossados pelo WhatsApp LLC ou pela Meta Platforms, Inc. O uso do WhatsApp é regido pelos <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener">termos e políticas do WhatsApp</a>.</div>
+        </div>
+
+        <h2>2) Dados que Podemos Coletar</h2>
+        <ul class="list-compact">
+          <li><strong>Identificadores:</strong> número de telefone do WhatsApp, nome de perfil e foto (quando disponibilizados).</li>
+          <li><strong>Conteúdo de mensagens:</strong> textos, mídias e anexos enviados por você ou por nós no atendimento.</li>
+          <li><strong>Metadados técnicos:</strong> carimbo de data/hora, status de entrega/leitura, IDs de mensagem, endereço IP do servidor, logs de webhook.</li>
+          <li><strong>Preferências de comunicação:</strong> opt-in/opt-out, templates aprovados, etiquetas de conversa.</li>
+          <li><strong>Dados transacionais:</strong> se você contratar ou comprar algo via atendimento (dados de pedido, suporte, etc.).</li>
+        </ul>
+
+        <h2>3) Base Legal (LGPD)</h2>
+        <p>Tratamos dados com fundamento em: <span class="chip">execução de contrato</span> <span class="chip">cumprimento de obrigação legal</span> <span class="chip">legítimo interesse</span> e, quando aplicável, <span class="chip">consentimento</span> para comunicações de marketing.</p>
+
+        <h2>4) Finalidades do Tratamento</h2>
+        <ul class="list-compact">
+          <li>Atendimento e suporte via WhatsApp.</li>
+          <li>Envio de notificações transacionais (ex.: atualizações de pedido, alertas de serviço).</li>
+          <li>Mensagens de marketing com <strong>opt-in</strong> e opção clara de descadastro.</li>
+          <li>Prevenção a fraudes, segurança e auditoria.</li>
+          <li>Melhorias de produto, analytics e treinamento de equipe (com dados minimizados).</li>
+        </ul>
+
+        <h2>5) Compartilhamento de Dados</h2>
+        <ul class="list-compact">
+          <li><strong>WhatsApp/Meta:</strong> para a entrega das mensagens via infraestrutura da plataforma.</li>
+          <li><strong>Provedores oficiais / BSPs:</strong> parceiros homologados para roteamento, envio e métricas.</li>
+          <li><strong>Serviços de nuvem e monitoramento:</strong> hospedagem, logs, observabilidade.</li>
+          <li><strong>Autoridades:</strong> quando exigido por lei ou ordem judicial.</li>
+        </ul>
+
+        <h2>6) Retenção e Eliminação</h2>
+        <p>Armazenamos mensagens e logs pelo período necessário às finalidades informadas e exigências legais/contábeis. Após esse prazo, realizamos a eliminação ou anonimização segura. Você pode solicitar exclusão pelo canal indicado em <a href="#direitos">Direitos do Titular</a>.</p>
+
+        <h2>7) Segurança</h2>
+        <ul class="list-compact">
+          <li>Criptografia em trânsito (HTTPS/TLS) entre nossos serviços e provedores.</li>
+          <li>Controle de acesso baseado em papéis e registros de auditoria.</li>
+          <li>Backups e segregação de ambientes (produção x teste).</li>
+          <li>Minimização de dados e <em>need-to-know</em>.</li>
+        </ul>
+
+        <h2>8) Cookies e Tecnologias Semelhantes</h2>
+        <p>Esta página pode usar cookies estritamente necessários (ex.: balanceamento) e analíticos (com consentimento, quando aplicável). O uso do WhatsApp em si é regido pelas políticas do WhatsApp/Meta.</p>
+
+        <h2>9) Transferências Internacionais</h2>
+        <p>Dados podem ser processados em datacenters fora do Brasil por WhatsApp/Meta ou provedores, observando salvaguardas contratuais e mecanismos adequados sob a LGPD.</p>
+
+        <h2 id="direitos">10) Seus Direitos (LGPD)</h2>
+        <ul class="list-compact">
+          <li>Confirmação de tratamento e acesso aos dados.</li>
+          <li>Correção de dados incompletos, inexatos ou desatualizados.</li>
+          <li>Anonimização, bloqueio ou eliminação de dados desnecessários.</li>
+          <li>Portabilidade (quando aplicável).</li>
+          <li>Informação sobre compartilhamento e possibilidade de não consentir.</li>
+          <li>Revogação do consentimento a qualquer tempo.</li>
+        </ul>
+        <p>Para exercer seus direitos, contate: <a href="mailto:contato@obsystem.com.br">contato@obsystem.com.br</a> (Encarregado/DPO) ou use o botão abaixo.</p>
+
+        <div class="cta" style="margin-top:10px">
+          <a class="btn primary" href="https://wa.me/+5569999601554" target="_blank" rel="noopener">Falar no WhatsApp</a>
+          <a class="btn" href="mailto:contato@obsystem.com.br">Solicitar meus dados</a>
+        </div>
+
+        <h2>11) Opt-in e Opt-out</h2>
+        <p>Você só receberá mensagens de marketing com seu <strong>opt-in</strong>. Para parar de receber, envie <span class="kbd">PARAR</span> ou <span class="kbd">SAIR</span> no nosso WhatsApp, ou clique em “descadastrar” quando disponível.</p>
+
+        <h2>12) Crianças e Adolescentes</h2>
+        <p>Nossos serviços não são direcionados a crianças. Se você acredita que tratamos dados de menor sem autorização adequada, contate-nos para remoção.</p>
+
+        <h2>13) Atualizações desta Política</h2>
+        <p>Podemos atualizar esta Política para refletir mudanças legais ou operacionais. Publicaremos a versão revisada nesta página, com nova data de vigência.</p>
+
+        <h2>14) Contato</h2>
+        <address class="muted">
+          OBSYSTEM TECNOLOGIA — 57.269.676/0001-00<br>
+          {{ENDERECO_COMPLETO}}<br>
+          E-mail do Encarregado (DPO): <a href="mailto:contato@obsystem.com.br">contato@obsystem.com.br</a>
+        </address>
+      </section>
+
+      <section class="card">
+        <h2>Resumo Rápido</h2>
+        <ul class="list-compact">
+          <li><strong>Canal:</strong> WhatsApp Business API (Cloud API ou BSP).</li>
+          <li><strong>Dados:</strong> telefone, nome, mensagens, metadados.</li>
+          <li><strong>Uso:</strong> suporte, notificações, marketing (com opt-in).</li>
+          <li><strong>Compartilha:</strong> WhatsApp/Meta e provedores necessários.</li>
+          <li><strong>Direitos:</strong> acesso, correção, exclusão, portabilidade.</li>
+          <li><strong>Contato:</strong> <a href="mailto:contato@obsystem.com.br">contato@obsystem.com.br</a></li>
+        </ul>
+
+        <h3>Boas Práticas Implementadas</h3>
+        <ul class="list-compact">
+          <li>Templates e etiquetas conforme políticas do WhatsApp.</li>
+          <li>Logs de webhook com retenção mínima necessária.</li>
+          <li>Segregação de dados de teste e produção.</li>
+        </ul>
+
+        <h3>Links Úteis</h3>
+        <ul class="list-compact">
+          <li><a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener">Política de Privacidade do WhatsApp</a></li>
+          <li><a href="https://www.facebook.com/business/help/2058515294227817" target="_blank" rel="noopener">Políticas Comerciais/Business</a></li>
+          <li><a href="https://developers.facebook.com/docs/whatsapp" target="_blank" rel="noopener">Documentação WhatsApp Business API</a></li>
+        </ul>
+
+        <h3>Como Pedir Exclusão</h3>
+        <p>Envie <span class="kbd">EXCLUIR</span> no WhatsApp ou um e-mail para <a href="mailto:contato@obsystem.com.br">contato@obsystem.com.br</a> com o assunto “Exclusão de dados (WhatsApp)”.</p>
+
+        <h3>Transparência</h3>
+        <p class="muted">Em auditorias, mantemos trilhas de acesso e versão desta Política para evidenciar conformidade.</p>
+      </section>
+    </div>
+
+    <footer>
+      © <span id="y"></span> OBSYSTEM TECNOLOGIA — Todos os direitos reservados.     
+    </footer>
+  </div>
+
+  <script>
+    // atualiza ano no rodapé automaticamente
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
